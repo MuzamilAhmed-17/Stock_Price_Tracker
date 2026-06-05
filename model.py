@@ -8,7 +8,7 @@ import joblib
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
-    passwd="Muzamil2k",
+    passwd="your_password",
     database="stock_price_tracker"
 )
 

@@ -5,7 +5,7 @@ from data_fetcher import fetch_data
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Muzamil2k",
+    password="your_password",
     database="stock_price_tracker"
 )
 

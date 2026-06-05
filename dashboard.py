@@ -13,7 +13,7 @@ st.subheader('AAPL - Apple Inc.')
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Muzamil2k",
+    password="your_password",
     database="stock_price_tracker"
 )
 
